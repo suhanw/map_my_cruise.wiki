@@ -1,4 +1,5 @@
 routes
+
   id: int
   user_id: int # foreign key to users table
   name: string
