@@ -1,13 +1,12 @@
 routes
-
-  id: int
-  user_id: int # foreign key to users table
-  name: string
-  city: string
-  createDate: date # ActiveRecord datestamp
-  distance: integer
-  elevation: integer
-  privacy: string
+*  id: int
+*   user_id: int # foreign key to users table
+*   name: string
+*   city: string
+*   createDate: date # ActiveRecord datestamp
+*   distance: integer
+*   elevation: integer
+*   privacy: string
 
 workouts
   id: int
