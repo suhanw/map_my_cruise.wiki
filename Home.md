@@ -8,4 +8,4 @@ Welcome to MapMyRunClone wiki!
 * [[Component Hierarchy|Component Hierarchy]]
 * [[Sample State|Sample State]]
 * [[Routes|Routes]]
-* [[Schema|Schema]]
+* [[Schema|Database Schema]]
