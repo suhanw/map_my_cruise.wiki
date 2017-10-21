@@ -8,5 +8,14 @@
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
 ### 5. Friending
+* Adequate styling
+* Smooth, bug-free navigation
+* Adequate and appropriate seeds to demonstrate the feature
 ### 6. Comments on runs
+* Adequate styling
+* Smooth, bug-free navigation
+* Adequate and appropriate seeds to demonstrate the feature
 ### 7. Dashboard that tracks completed runs
+* Adequate styling
+* Smooth, bug-free navigation
+* Adequate and appropriate seeds to demonstrate the feature
