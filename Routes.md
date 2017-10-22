@@ -1,4 +1,39 @@
-### Frontend Routes
+### `routes`
+* `GET /api/routes` => return the routes created by current user
+* `GEt /api/routes/:route_id` => show details for one workout
+* `POST /api/routes` => create a route
+* `PATCH /api/routes/:route_id` => edit a route
+* `DELETE /api/routes/:route_id` => delete a route
+
+### `workouts`
+* `GET /api/workouts` => return the workouts logged by current user
+* `GET /api/workouts/:id` => show details for one workout
+* `POST /api/workouts` => log a workout
+* `PATCH /api/workouts/:workout_id` => edit a workout
+* `DELETE /api/workouts/:workout_id` => delete a workout
+
+### `comments`
+* `GET /api/workouts/:workout_id/comments` => index comments for a given workout
+* `POST /api/workouts/:workout_id/comments` => create comment
+* `DELETE /api/comments/:comment_id` => delete comment
+
+### `likes`
+* `GET /api/workouts/:workout_id/likes` => index likes for a given workout
+* `POST /api/workouts/:workout_id/likes` => create like
+* `DELETE /api/likes/:like_id` => unlike
+
+### `users`
+* `GET /api/users` => returns users for user/friend search
+* `POST /api/users` => sign up
+* `PATCH /api/users/:user_id` => edit profile 
+
+### `friends`
+* `GET /api/users/:user_id/friends` => returns current/pending friends for current user
+* `POST /api/users/:user_id/friends` => submit friend request
+* `PATCH /api/users/:user_id/friends/:friends_id` => accept friend request
+
+
+## Frontend Routes
 * `/login` => LoginForm
 * `/signup` => SignupForm
 * `/profile` => edit current user profile
