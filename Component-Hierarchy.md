@@ -1,4 +1,4 @@
-## Feature 1: Log In and Sign Up
+## Feature 1: New account creation, login, and guest/demo login
 
 ### Intro page before login
 
