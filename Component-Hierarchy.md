@@ -7,19 +7,13 @@
   * `IntroPage`
   * `Footer`
   
-### To sign up
+### To sign up or log in
 
 * `App`
   * `NavBar`
-  * `SignupForm`
-  
-### To log in
+  * `SessionFormContainer` + `SessionForm`
 
-* `App`
-  * `NavBar`
-  * `LoginForm`
-
-### Common across all views
+## Common across all views
 
 * `Root`
   - `App`
@@ -30,7 +24,7 @@
 
 Note: All other components are rendered inside of MainPage
 
-## Feature 2: Making running routes using map
+## Feature 4: Making running routes using map
 
 ### To display routes
   * `DisplayRoutes`
@@ -53,7 +47,7 @@ Note: All other components are rendered inside of MainPage
       * `RouteMap`
     * `RouteNav`
 
-## Feature 3: Dashboard that tracks completed runs
+## Feature 5: Dashboard that tracks completed runs
 
 ### To display workouts
 * `DisplayWorkoutsContainer`
@@ -71,7 +65,7 @@ Note: All other components are rendered inside of MainPage
     * `WorkoutDetails`
     * `WorkoutMap`
 
-## Feature 4: Comments on runs
+## Feature 6: Comments on runs
 
 ### To view and add comments on the workout show page
   * `DisplayWorkoutContainer`
@@ -82,7 +76,7 @@ Note: All other components are rendered inside of MainPage
           * `CommentForm`
 
 
-## Feature 5: Friending
+## Feature 7: Friending
 
 ### To display friends
 * `DisplayFriends`
