@@ -24,8 +24,8 @@ Note: All other components are rendered inside of MainPage
     - `Map`
 
 ### To show one route
-* ShowRouteContainer
-  * ShowRoute
-    * RouteDetails
-      * RouteMap
-    * RouteNav
+* `ShowRouteContainer`
+  * `ShowRoute`
+    * `RouteDetails`
+      * `RouteMap`
+    * `RouteNav`
