@@ -12,7 +12,7 @@
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
 ### 6. Comments on runs (workouts)
-* Users can comment and/or like a workout, the comments and like count is displayed for each workout
+* Users can comment on and/or like a workout, the comments and like count is displayed for each workout
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
