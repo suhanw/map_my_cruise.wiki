@@ -1,3 +1,9 @@
+## HTML
+
+* `GET / StaticPagesController#root`
+
+## API Endpoints
+
 ### `routes`
 * `GET /api/routes` => return the routes created by current user
 * `GEt /api/routes/:route_id` => show details for one workout
