@@ -1,7 +1,7 @@
 Welcome to MapMyRunClone wiki!
 
-# MapMyRunClone Proposal
-[MapMyRunClone Heroku](#) (to update with real link)
+# MapMyCruise Proposal
+[MapMyCruise Heroku](#) (to update with real link)
 
 * [[MVP list|MVP list]]
 * [[Wireframes|Wireframes]]
