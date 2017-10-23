@@ -1,4 +1,6 @@
-Welcome to MapMyRunClone wiki!
+Welcome to MapMyCruise wiki!
+
+MapMyCruise, a MapMyRun clone, is a social media application that allows users to publicly create and share favorite running routes, log workouts that can be viewed and liked by other users.
 
 # MapMyCruise Proposal
 [MapMyCruise Heroku](#) (to update with real link)
