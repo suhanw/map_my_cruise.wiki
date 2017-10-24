@@ -66,8 +66,11 @@
       },
 
       session: {
-        id: 1,
-        username: 'tom_cruise',
-        img_url: "..."
+        currentUser: {
+           id: 1,
+           email: 'tom_cruise@gmail.com',
+           username: 'tom_cruise',
+           img_url: "..."
+        }
       }
     }
