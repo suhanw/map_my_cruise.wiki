@@ -61,8 +61,7 @@
       },
 
       errors: {
-        login: ["Incorrect username/password combination."],
-        signup: ["Please enter all required fields."]
+        session: ["Incorrect username/password combination."],
       },
 
       session: {
