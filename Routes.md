@@ -13,7 +13,7 @@
 
 ### `workouts`
 * `GET /api/workouts` => return the workouts logged by current user
-* `GET /api/workouts/:id` => show details for one workout
+* `GET /api/workouts/:id` => show details for one workout, which will also fetch the likes
 * `POST /api/workouts` => log a workout
 * `PATCH /api/workouts/:workout_id` => edit a workout
 * `DELETE /api/workouts/:workout_id` => delete a workout
@@ -24,7 +24,6 @@
 * `DELETE /api/comments/:comment_id` => delete comment
 
 ### `likes`
-* `GET /api/workouts/:workout_id/likes` => index likes for a given workout
 * `POST /api/workouts/:workout_id/likes` => create like
 * `DELETE /api/likes/:like_id` => unlike
 
