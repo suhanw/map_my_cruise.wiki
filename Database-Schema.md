@@ -10,14 +10,6 @@
 | elevation | integer | |
 | privacy | string | |
 
-## `latlng`
-| column name | data type | notes |
-| --- | --- | --- |
-|id|int||
-|route_id|int|foreign key to routes table|
-|lat|float||
-|lng|float||
-|order|int| to indicate the order of LatLngs along a route|
 
 ## `workouts`
 | column name | data type | notes |
