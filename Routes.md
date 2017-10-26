@@ -11,12 +11,6 @@
 * `PATCH /api/routes/:route_id` => edit a route
 * `DELETE /api/routes/:route_id` => delete a route
 
-### `latlng`
-* `GET /api/routes/:route_id/latlng` => return LatLng points making up a route
-* `POST /api/routes/:route_id/latlng/` => create a LatLng point
-* `PATCH /api/routes/:route_id/latlng/:id` => edit an existing LatLng
-* `DELETE /api/routes/:route_id/latlng/:id` => remove a LatLng from a route
-
 ### `workouts`
 * `GET /api/workouts` => return the workouts logged by current user
 * `GET /api/workouts/:id` => show details for one workout, which will also fetch the likes
