@@ -4,6 +4,7 @@
 | id | int | |
 | user_id | int |  foreign key to users table |
 | name | string | |
+| polyline | string | captures route info |
 | city | string | |
 | createDate | date |  ActiveRecord datestamp |
 | distance | integer | |
