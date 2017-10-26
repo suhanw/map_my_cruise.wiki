@@ -17,7 +17,6 @@
 | user_id | int |  foreign key to users table |
 | route_id | int |  foreign key to routes table |
 | name | string | |
-| distance | int | |
 | duration | int | |
 | privacy | string | |
 
